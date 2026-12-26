@@ -4,6 +4,8 @@ Chat with an AI medical assistant in Iraqi Arabic, and it builds your medication
 
 [Download Dawai for Android or open it on iPhone](https://dawai.mobserver.dev)
 
+![Dawai home page](preview.png)
+
 ## Your assistant
 
 - **Lilo or Lulu.** Pick a male or female assistant the first time you open the app. Each has its own personality and color theme.
