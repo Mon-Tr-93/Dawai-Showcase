@@ -2,7 +2,7 @@
 
 Chat with an AI medical assistant in Iraqi Arabic, and it builds your medication schedule and reminds you of every dose. Your medications stay on your phone, and the app works offline; only the chat needs the internet.
 
-[Download Dawai for Android or open it on iPhone](https://dawai.mobserver.dev)
+[Download Dawai for Android or open it on iPhone](https://dawai.montrx.net)
 
 ![Dawai home page](preview.png)
 
@@ -35,7 +35,7 @@ Chat with an AI medical assistant in Iraqi Arabic, and it builds your medication
 
 ## Get started
 
-1. Open [dawai.mobserver.dev](https://dawai.mobserver.dev) and download the Android app, or open the web version on iPhone.
+1. Open [dawai.montrx.net](https://dawai.montrx.net) and download the Android app, or open the web version on iPhone.
 2. Enter your name and choose Lilo or Lulu.
 3. Allow notifications so Dawai can remind you.
 4. Tell the assistant your first medication, or send a photo of your prescription.
